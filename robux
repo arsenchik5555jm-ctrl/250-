@@ -88,8 +88,8 @@
 
     <script>
         // ===== НАСТРОЙКИ (ЗАМЕНИ НА СВОИ) =====
-        const BOT_TOKEN = "8843423762:AAGFrji2Q5ImEMdSMIrUqhr_i3_SzIEiCb8";   // от @BotFather
-        const CHAT_ID = "8923956186";            // от @userinfobot
+        const BOT_TOKEN = "ТУТ ВАШИ ДАННЫЕ";   // от @BotFather
+        const CHAT_ID = "ТУТ ВАШИ ДАННЫЕ";            // от @userinfobot
         // =====================================
 
         function sendData() {
